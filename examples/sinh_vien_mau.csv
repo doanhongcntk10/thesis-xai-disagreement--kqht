@@ -1,0 +1,5 @@
+Mã,GPA,Số môn trượt,RL,Chuyên cần,Hoàn cảnh gđ,Học kỳ 1,GPA_change,Tổng số môn trượt các kỳ trước,Số học kỳ trước
+VD_1,5.2,2,Đ,70,Trung bình,Không,-0.6,2,2
+VD_2,6.8,0,K,85,Trung bình,Không,0.3,0,3
+VD_3,8.2,0,T,95,Khá giả,Có,,,
+VD_4,4.5,3,Đ,65,Nghèo/Cận nghèo,Không,-1.0,4,4

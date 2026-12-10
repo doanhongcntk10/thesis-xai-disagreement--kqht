@@ -1,0 +1,73 @@
+{
+  "cau_hinh": {
+    "Bo dac trung": "Original+Fuzzy",
+    "Model": "MLPClassifier",
+    "Bien the": "SMOTE"
+  },
+  "top3": [
+    {
+      "Bo dac trung": "Original+Fuzzy",
+      "Model": "MLPClassifier",
+      "Bien the": "SMOTE"
+    },
+    {
+      "Bo dac trung": "Original",
+      "Model": "MLPClassifier",
+      "Bien the": "SMOTE"
+    },
+    {
+      "Bo dac trung": "Original+Fuzzy",
+      "Model": "LogisticRegression",
+      "Bien the": "SMOTE"
+    }
+  ],
+  "tau_theo_seed": {
+    "Không cân bằng|42": 0.25,
+    "SMOTE|42": 0.48,
+    "Borderline-SMOTE|42": 0.63,
+    "ADASYN|42": 0.64,
+    "Không cân bằng|43": 0.29,
+    "SMOTE|43": 0.59,
+    "Borderline-SMOTE|43": 0.68,
+    "ADASYN|43": 0.62,
+    "Không cân bằng|44": 0.23,
+    "SMOTE|44": 0.49,
+    "Borderline-SMOTE|44": 0.69,
+    "ADASYN|44": 0.62,
+    "Không cân bằng|45": 0.26,
+    "SMOTE|45": 0.64,
+    "Borderline-SMOTE|45": 0.71,
+    "ADASYN|45": 0.62,
+    "Không cân bằng|46": 0.36,
+    "SMOTE|46": 0.61,
+    "Borderline-SMOTE|46": 0.62,
+    "ADASYN|46": 0.62
+  },
+  "tau_trung_binh": 0.57,
+  "trong_so_score": {
+    "Cohen_Kappa": 0.239,
+    "G_mean": 0.254,
+    "F2_CD": 0.255,
+    "AUC": 0.2516
+  },
+  "primary_metric": "Score",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "ma_bam_cv": "88769f5d998e7244ced44ab371ac80971056a762d45681f73e7c6eafbb167faf",
+  "phien_ban": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "scikit-fuzzy": "0.5.0",
+    "scipy": "1.16.3"
+  },
+  "thoi_diem": "2026-11-28 07:30:06",
+  "sha256": "05af008cbf88bc533a2fc859f8e616171d53c95f28ccefba3a011433d0994fea"
+}

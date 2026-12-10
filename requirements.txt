@@ -1,0 +1,15 @@
+# Phiên bản dùng trong lần chạy tạo ra results/ (xem sheet "Phien ban" trong results/KetQua.xlsx).
+# Python 3.13. Phiên bản khác có thể làm thay đổi kết quả cross-validation và mã băm trong tệp chốt.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+scikit-fuzzy==0.5.0
+shap==0.54.1
+lime==0.2.0.1
+# Không ảnh hưởng đến kết quả số:
+matplotlib
+openpyxl
+joblib
+networkx   # scikit-fuzzy (control) cần networkx

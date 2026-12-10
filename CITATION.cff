@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Nếu dùng mã nguồn này, vui lòng trích dẫn luận văn dưới đây."
+title: "Đề xuất giải pháp tăng cường dữ liệu trong việc đánh giá tình trạng học tập của sinh viên"
+type: software
+authors:
+  - family-names: "Đoàn"
+    given-names: "Thị Hồng"
+license: MIT
+version: "1.0"
+date-released: "2026-12-09"
+keywords:
+  - data augmentation
+  - SMOTE
+  - fuzzy inference
+  - explainable AI
+  - academic performance prediction
+preferred-citation:
+  type: thesis
+  thesis-type: "Luận văn thạc sĩ Công nghệ thông tin"
+  title: "Đề xuất giải pháp tăng cường dữ liệu trong việc đánh giá tình trạng học tập của sinh viên"
+  authors:
+    - family-names: "Đoàn"
+      given-names: "Thị Hồng"
+  institution:
+    name: "Trường Đại học Lạc Hồng"
+    city: "Đồng Nai"
+    country: VN
+  year: 2026
+references:
+  - type: article
+    title: "Đánh giá độ bất đồng giữa các phương pháp xAI trong dự báo kết quả học tập của sinh viên"
+    authors:
+      - family-names: "Đoàn"
+        given-names: "Thị Hồng"
+      - family-names: "Trần"
+        given-names: "Văn Lăng"
+    journal: "Tạp chí Khoa học Trường Đại học Ngoại ngữ – Tin học Thành phố Hồ Chí Minh (Tạp chí Khoa học HUFLIT)"
+    notes: "Đã được chấp nhận đăng"

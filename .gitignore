@@ -1,0 +1,29 @@
+# ---- KHÔNG đưa dữ liệu thật của sinh viên lên GitHub ----
+data/*.xlsx
+data/*.xls
+data/*.csv
+!data/CG_TL_full_gia_lap.xlsx
+CG_TL_full.xlsx
+CD_CG_TL_fuzzy.xlsx
+*_du_bao.xlsx
+
+# Kết quả của các lần chạy thử (không phải kết quả chính thức trong results/)
+chay_thu/
+/figures/
+/KetQua.xlsx
+/cau_hinh_chot.json
+/mo_hinh_du_bao_KQHT.joblib
+/du_bao_kqht.py
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+~$*.xlsx
