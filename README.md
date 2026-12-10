@@ -3,7 +3,7 @@
 Mã nguồn và kết quả của luận văn thạc sĩ Công nghệ thông tin (mã ngành 8480201), Trường Đại học Lạc Hồng.
 
 - **Tác giả:** Đoàn Thị Hồng
-- **Người hướng dẫn khoa học:** PGS.TS. Trần Văn Lăng
+- **Người hướng dẫn khoa học:** (1) PGS.TS. Trần Văn Lăng, (2) TS. Võ Văn Vi
 - **Bài toán:** từ dữ liệu học kỳ t, dự báo kết quả học tập (KQHT) phần văn hóa của học kỳ t + 1 theo bốn mức Chưa đạt (CĐ), Đạt (Đ), Khá (K), Tốt (T), ưu tiên phát hiện sớm sinh viên có nguy cơ "Chưa đạt".
 
 > *English summary.* Code and results of a master's thesis on two-level data augmentation for predicting next-semester academic performance of vocational-college students: (i) feature-level augmentation with a Fuzzy Risk Score from a 24-rule hierarchical Mamdani system; (ii) sample-level augmentation (SMOTE, Borderline-SMOTE, ADASYN) followed by a validity-repair step. Configuration and alert threshold are locked (SHA-256) before the test semester is evaluated; results are compared with simple balancing methods and a GPA-threshold rule, and explained with SHAP, LIME and Permutation Importance. The student data are not public.
